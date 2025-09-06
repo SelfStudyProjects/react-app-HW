@@ -8,5 +8,6 @@ function App() {
     </div>
   );
 }
+// JS 코드 + html 태그 => 외부 라이브러리(babel)
 
 export default App;
